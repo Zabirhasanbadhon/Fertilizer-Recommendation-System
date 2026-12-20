@@ -330,18 +330,6 @@ Always use local soil-test results and consult a qualified agricultural extensio
 
 ---
 
-## 🔮 Future Improvements
-
-- [ ] Integrate larger and locally collected agricultural datasets.
-- [ ] Add crop-specific nutrient requirement tables from verified sources.
-- [ ] Add per-prediction explanations using SHAP.
-- [ ] Improve model probability calibration.
-- [ ] Add a Bengali-language interface.
-- [ ] Add more regional soil and crop categories.
-- [ ] Package the application as a Windows `.exe`.
-- [ ] Expand agricultural reference information using verified publications.
-
----
 
 ## 👨‍💻 Developer
 
