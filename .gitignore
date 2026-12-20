@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+logs/*.log
+# generated at run time
+models/*.pkl
+models/*.json
+database/*.db
+reports/*.pdf
+reports/*.csv
+# dataset has its own licence - download it yourself, do not commit it
+dataset/*.csv
